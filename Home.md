@@ -7,6 +7,8 @@ Project is build on Qt 6.4.2
  - Download proper version of QT
  - Open project with Qt or other environment
 
+ - To deploy paste in QT 6.4 command line: windeployqt --qmldir <location of qml folder> <location of exe>
+
 # Versioning
 X.Y.Z
 
