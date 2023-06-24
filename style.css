@@ -1,0 +1,10 @@
+.function{
+    color:rgb(245, 245, 75);
+}
+.variable{
+    color:rgb(245, 177, 75);
+}
+.deprecated{
+    color:rgb(215, 85, 85);
+    text-decoration: line-through;
+}
